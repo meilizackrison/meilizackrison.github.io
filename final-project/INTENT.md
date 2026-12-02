@@ -13,7 +13,7 @@ Done:
 - are all buttons at least 44x44 px? 
 - does the page work at 200% zoom? 
 - does each webpage have a navigation link back to the homepage? 
-- does each webpage have a unique color palette and typography?
+- is there a coherant and acessible color palette and typography? 
 - is all the written copy edited to comply with CMOS?
 - is each hyperlink descriptive instead of just "click me." 
 
