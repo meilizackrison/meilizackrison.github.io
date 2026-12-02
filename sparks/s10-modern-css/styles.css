@@ -1,0 +1,120 @@
+:root {
+  color-scheme: light dark;
+  --color-page: #e8eef7;
+  --color-surface: #f7fcff;
+  --color-text: #263238;
+  --color-muted: #52616B;
+  --color-accent: #315C4B;
+  --color-border: #728078;
+  --space-xs: 0.5rem;
+  --space-s: 0.75rem;
+  --space-m: 1rem;
+  --space-l: 1.5rem;
+  --space-xl: 2rem;
+  --radius-card: 0.75rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #17211D;
+    --color-surface: #202D27;
+    --color-text: #F4F1E8;
+    --color-muted: #C3CEC7;
+    --color-accent: #A6D7B5;
+    --color-border: #84958A;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: var(--space-m);
+  background: var(--color-page);
+  color: var(--color-text);
+}
+
+header {
+  margin-bottom: var(--space-xl);
+}
+
+nav {
+  margin-bottom: var(--space-m);
+}
+
+h1 {
+  margin: 0 0 var(--space-s);
+}
+
+header p,
+footer p {
+  margin: 0;
+}
+
+header p {
+  color: var(--color-muted);
+}
+
+h2 {
+  margin: 0 0 var(--space-m);
+}
+
+a {
+  color: var(--color-accent);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: var(--space-xs);
+}
+
+.story-list {
+  display: grid;
+  gap: var(--space-s);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.story {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  padding: var(--space-l);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.story input {
+  accent-color: var(--color-accent);
+}
+
+.story-status {
+  display: none;
+  margin-inline-start: var(--space-xs);
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.story:has(:checked) .story-title {
+  text-decoration: line-through;
+}
+
+.story:has(:checked) .story-status {
+  display: inline;
+}
+
+.story:has(input:focus-visible) {
+  outline: 3px solid var(--color-accent);
+  outline-offset: var(--space-xs);
+}
+
+footer {
+  margin-top: var(--space-xl);
+}
