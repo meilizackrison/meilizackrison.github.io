@@ -1,4 +1,4 @@
-# NOTES — <modern css>
+# NOTES — <tokens and dark mode>
 
 ## Intent
 A bedtime-story shelf for a family: a checklist with the stories read this week. The stories will be Goodnight Moon, The Snowy Day, Where the Sidewalk Ends, Silvermist and the Ladybug Curse, and Little House in the Big Woods. 
