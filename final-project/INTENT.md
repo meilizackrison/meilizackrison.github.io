@@ -4,7 +4,7 @@ Who it’s for: My friend McKenzie who is in my major who asked me why I wanted 
 
 My definition: Digital Humanities uses technology to amplify and showcase art, writing, and other humanities fields. It is a museum's archive, an app that chooses a poem a day, a corpus of Calvin and Hobbes works, and any digital media that is ultimately celebrating and expressing some essential humanity in us. 
 
-Three examples: first, a blog showcasing articles about writing and publishing in a readable fashion, because the internet has transformed newspapers and magazines which are a part of the humanities. second, a digital art gallery showcasing art from museums, because the internet allows people who would not see a work in person to view art from all over. third, a library's webpage with events and services listed, because the intenet helps promote community building by reaching broader audiences. 
+Three examples: first, a blog showcasing articles about writing and publishing in a readable fashion, because the internet has transformed newspapers and magazines which are a part of the humanities. second, a digital art gallery showcasing art from museums, because the internet allows people who would not see a work in person to view art from all over. third, a library's webpage with events and services listed, because the intent helps promote community building by reaching broader audiences. 
 
 Done: 
 - does each image have understandable alt text?
@@ -13,7 +13,7 @@ Done:
 - are all buttons at least 44x44 px? 
 - does the page work at 200% zoom? 
 - does each webpage have a navigation link back to the homepage? 
-- is there a coherant and acessible color palette and typography? 
+- is there a coherent and accessible color palette and typography? 
 - is all the written copy edited to comply with CMOS?
 - is each hyperlink descriptive instead of just "click me." 
 
@@ -26,5 +26,5 @@ One risk: the agent will put a piece of information in a div when an article or 
 - [+] 1. Intent brief (Mon Nov 23)
 - [+] 2. The shell is live: five pages, shared nav, one CSS file, definition draft and two sources on the home page (Mon Nov 30)
 - [+] 3. Examples drafted: overview, analysis draft with a specific, credited media, links (Wed Dec 2)
-- [ ] 4. Reflections drafted; audit run on every page, and fixes made (Mon Dec 7)
-- [ ] 5. /check passes with both "done" lists; NOTES.md has every section (Wed Dec 9)
+- [+] 4. Reflections drafted; audit run on every page, and fixes made (Mon Dec 7)
+- [+] 5. /check passes with both "done" lists; NOTES.md has every section (Wed Dec 9)
