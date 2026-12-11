@@ -6,13 +6,13 @@
 
 :root {
   color-scheme: light;
-  --color-page: #f5f2ea;
-  --color-surface: #fffefa;
-  --color-header: #e5ede8;
-  --color-text: #1e2b32;
-  --color-link: #15564f;
-  --color-link-hover: #0e443f;
-  --color-border: #71817a;
+  --color-page: #FFFAFA;
+  --color-surface: #FFFAFA;
+  --color-header: #ffdcdf;
+  --color-text: #32231e;
+  --color-link: #194d1b;
+  --color-link-hover: #0d2b0f;
+  --color-border: #8a3200;
   --color-focus: #8a3200;
 }
 
@@ -70,6 +70,20 @@ nav a:hover {
   text-underline-offset: 0.2em;
 }
 
+nav a[aria-current="page"] {
+  flex-direction: column;
+  gap: 0.25rem;
+  text-decoration: underline;
+  text-decoration-thickness: 0.15em;
+  text-underline-offset: 0.2em;
+}
+
+.current-page-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
 a {
   color: var(--color-link);
   text-decoration-thickness: 0.1em;
@@ -95,7 +109,7 @@ main {
   box-shadow: 0 0.4rem 1.2rem rgb(30 43 50 / 0.08);
 }
 
-main:has(figure) {
+main:has(> figure) {
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   grid-template-areas:
     "heading media"
@@ -105,15 +119,15 @@ main:has(figure) {
   column-gap: clamp(1.5rem, 4vw, 3rem);
 }
 
-main:has(figure) > h1 {
+main:has(> figure) > h1 {
   grid-area: heading;
 }
 
-main:has(figure) > p {
+main:has(> figure) > p {
   grid-area: copy;
 }
 
-main:has(figure) > a {
+main:has(> figure) > a {
   grid-area: project;
   justify-self: start;
   padding: 0.6rem 0.9rem;
@@ -125,13 +139,13 @@ main:has(figure) > a {
   text-decoration: none;
 }
 
-main:has(figure) > a:hover {
+main:has(> figure) > a:hover {
   border-color: var(--color-link-hover);
   background: var(--color-link-hover);
   text-decoration: underline;
 }
 
-main:has(figure) > figure {
+main:has(> figure) > figure {
   grid-area: media;
   min-width: 0;
   margin: 0;
@@ -160,12 +174,81 @@ p {
   margin: 0;
 }
 
+.example-previews {
+  display: grid;
+  gap: 1rem;
+}
+
+.example-previews h2,
+.preview-card h3 {
+  margin: 0;
+}
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.preview-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-page);
+}
+
+.preview-card figure {
+  width: 100%;
+  margin: 0;
+}
+
+.preview-card img {
+  height: 12rem;
+  padding: 0.5rem;
+  background: var(--color-surface);
+  object-fit: contain;
+}
+
+.preview-card figcaption {
+  font-size: 0.85rem;
+}
+
+.preview-card p {
+  flex-grow: 1;
+}
+
+.preview-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0.55rem 0.85rem;
+  border: 2px solid var(--color-link);
+  border-radius: 0.5rem;
+  background: var(--color-link);
+  color: var(--color-surface);
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.preview-link:hover {
+  border-color: var(--color-link-hover);
+  background: var(--color-link-hover);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 @media (max-width: 48rem) {
   nav ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  main:has(figure) {
+  main:has(> figure) {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "heading"
